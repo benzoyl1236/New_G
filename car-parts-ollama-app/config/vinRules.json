@@ -1,0 +1,53 @@
+{
+  "US": [
+    "1",
+    "4",
+    "5"
+  ],
+
+  "CANADA": [
+    "2"
+  ],
+
+  "MEXICO": [
+    "3"
+  ],
+
+  "JAPAN": [
+    "J"
+  ],
+
+  "KOREA": [
+    "K"
+  ],
+
+  "GERMANY": [
+    "WBA",
+    "WBS",
+    "WBY",
+    "WBX",
+    "WDB",
+    "WDD",
+    "WAU",
+    "WUA",
+    "TRU",
+    "WP0",
+    "WVW"
+  ],
+
+  "UK": [
+    "S"
+  ],
+
+  "ITALY": [
+    "Z"
+  ],
+
+  "SWEDEN": [
+    "Y"
+  ],
+
+  "CHINA": [
+    "L"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "BMW": {
+    "3R92": "F82 M4",
+    "3C91": "F80 M3",
+    "8M91": "G80 M3",
+    "8M92": "G82 M4",
+    "43AZ": "F87 M2",
+    "11AZ": "G87 M2",
+    "FR92": "F90 M5",
+    "CS92": "G90 M5"
+  },
+
+  "Mercedes-Benz": {
+    "204": "C63 AMG W204",
+    "205": "C63 AMG W205",
+    "213": "E63 AMG W213",
+    "222": "S63 AMG W222"
+  },
+
+  "Audi": {
+    "8V": "RS3 8V",
+    "8Y": "RS3 8Y",
+    "8T": "RS5 B8",
+    "F5": "RS5 B9",
+    "4G": "RS7 C7",
+    "4K": "RS7 C8"
+  },
+
+  "Porsche": {
+    "ZZZ92": {
+      "model": "928",
+      "engine": ["V8"],
+      "body": "Coupe"
+    },
+    "ZZZ95": {
+      "model": "Boxster",
+      "engine": ["Flat-6", "Flat-4"],
+      "body": "Convertible"
+    },
+    "ZZZ96": {
+      "model": "Cayman",
+      "engine": ["Flat-6", "Flat-4"],
+      "body": "Coupe"
+    },
+    "ZZZ97": {
+      "modelFamily": "911",
+      "engine": ["Flat-6"],
+      "body": "Coupe",
+      "transmission": "PDK",
+      "variants": {
+        "AA": "Carrera",
+        "AB": "Carrera S",
+        "GT": "GT3",
+        "TB": "Turbo"
+      }
+    }
+  },
+
+  "Toyota": {
+    "JZA80": "Supra MK4",
+    "A90": "Supra MK5",
+    "AE86": "Corolla AE86"
+  },
+
+  "Nissan": {
+    "BNR32": "Skyline GT-R R32",
+    "BCNR33": "Skyline GT-R R33",
+    "BNR34": "Skyline GT-R R34"
+  },
+
+  "Honda": {
+    "FK8": "Civic Type R FK8",
+    "FL5": "Civic Type R FL5",
+    "AP1": "S2000 AP1",
+    "AP2": "S2000 AP2"
+  },
+
+  "Subaru": {
+    "GDB": "Impreza WRX STI GDB",
+    "VA": "WRX STI VA"
+  },
+
+  "Tesla": {
+    "3": "Model 3",
+    "Y": "Model Y",
+    "S": "Model S",
+    "X": "Model X"
+  },
+
+  "Ferrari": {
+    "F142": "458 Italia",
+    "F154": "488 GTB"
+  },
+
+  "Lamborghini": {
+    "LB724": "Huracan",
+    "LB834": "Aventador"
+  }
+}

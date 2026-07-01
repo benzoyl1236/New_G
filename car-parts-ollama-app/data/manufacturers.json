@@ -1,0 +1,59 @@
+{
+  "WBA": "BMW",
+  "WBS": "BMW",
+  "WBY": "BMW",
+  "WBX": "BMW",
+
+  "WDB": "Mercedes-Benz",
+  "WDD": "Mercedes-Benz",
+  "WDC": "Mercedes-Benz",
+
+  "WAU": "Audi",
+  "WUA": "Audi",
+  "TRU": "Audi",
+
+  "WP0": "Porsche",
+
+  "WVW": "Volkswagen",
+
+  "SAL": "Land Rover",
+  "SAD": "Jaguar",
+
+  "JHM": "Honda",
+  "JHL": "Honda",
+
+  "JT2": "Toyota",
+  "JT3": "Toyota",
+  "JTD": "Toyota",
+
+  "JF1": "Subaru",
+  "JF2": "Subaru",
+
+  "JN1": "Nissan",
+  "JN8": "Nissan",
+
+  "JN6": "Infiniti",
+
+  "KMH": "Hyundai",
+  "KNA": "Kia",
+
+  "1HG": "Honda",
+  "1FA": "Ford",
+  "1FZ": "Ford",
+
+  "1G1": "Chevrolet",
+  "1GC": "Chevrolet",
+
+  "2G1": "Chevrolet",
+
+  "3VW": "Volkswagen",
+
+  "5YJ": "Tesla",
+
+  "ZFF": "Ferrari",
+  "ZAM": "Maserati",
+  "ZAR": "Alfa Romeo",
+
+  "YS3": "Saab",
+  "YV1": "Volvo"
+}

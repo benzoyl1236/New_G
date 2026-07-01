@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VIN Decoder</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+
+    <div class="search-box">
+      <input id="vinInput" placeholder="Enter VIN..." maxlength="17"/>
+      <button onclick="decodeVin()">🔍 Decode VIN</button>
+    </div>
+
+    <div id="status"></div>
+
+    <div id="vehicleInfo" class="hidden">
+      <h2>📋 Vehicle Information</h2>
+
+      <div class="info-grid">
+        <div class="card"><label>VIN</label><span id="vin"></span></div>
+        <div class="card"><label>Manufacturer</label><span id="make"></span></div>
+        <div class="card"><label>Model</label><span id="model"></span></div>
+        <div class="card"><label>Year</label><span id="year"></span></div>
+        <div class="card"><label>Engine</label><span id="engine"></span></div>
+        <div class="card"><label>Body</label><span id="body"></span></div>
+        <div class="card"><label>Transmission</label><span id="transmission"></span></div>
+        <div class="card"><label>Region</label><span id="region"></span></div>
+      </div>
+    </div>
+
+    <div id="vinBreakdown" class="hidden">
+      <h2>🔢 VIN Breakdown</h2>
+      <div id="vinBoxes"></div>
+    </div>
+
+    <div id="partsSection" class="hidden">
+      <h2>🔧 Matching Parts</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Part Name</th>
+            <th>OEM Number</th>
+            <th>Category</th>
+            <th>Supplier Price</th>
+            <th>Market Price</th>
+            <th>Profit</th>
+          </tr>
+        </thead>
+        <tbody id="partsTable"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
